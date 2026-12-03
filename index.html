@@ -180,7 +180,7 @@
       <div class="table-wrap">
         <table class="ads-table" id="activeAdsTable"></table>
       </div>
-      <p class="section-note">Números acumulados desde o início da veiculação até 09/11/2026, não apenas o mês corrente. Apenas anúncios ativos no momento.</p>
+      <p class="section-note">Números acumulados desde o início da veiculação até 03/12/2026, não apenas o mês corrente. Apenas anúncios ativos no momento.</p>
     </section>
   </div>
 
@@ -300,6 +300,16 @@ const ENTRIES = [
     captleads: 35, captcpl: 8.57, captvalor: 299.78,
     captvendaleads: 30, captvendacpl: 6.79, captvendavalor: 203.81,
     captlocleads: 5, captloccpl: 19.19, captlocvalor: 95.97
+  },
+  {
+    monthKey: '2026-11',
+    alcance: 46986, cpm: 2.27, valortopo: 360.98,
+    leads: 164, cpl: 4.71, valorfundo: 772.35,
+    fb: 8150, fbgrowth: 13.19,
+    ig: 40900, iggrowth: 15.37,
+    captleads: 19, captcpl: 14.74, captvalor: 280.11,
+    captvendaleads: 16, captvendacpl: 11.55, captvendavalor: 184.73,
+    captlocleads: 3, captloccpl: 31.79, captlocvalor: 95.38
   }
 ];
 
@@ -515,19 +525,16 @@ function drawCharts(entries){
 render(ENTRIES);
 
 const CREATIVES_TOPO = [
-  { ad: '120238241077610519', src: 'assets/creatives/topo-video-escritorio.jpg', label: 'Vídeo institucional — equipe no escritório', badge: 'VÍDEO' },
   { ad: '120248278452140519', src: 'assets/creatives/correspondente-caixa.jpg', label: 'Vídeo — correspondente Caixa', badge: 'VÍDEO' },
   { ad: '120248278357960519', src: 'assets/creatives/topo-parodia-ipiranga.jpg', label: 'Vídeo — paródia Ipiranga', badge: 'VÍDEO' }
 ];
 
 const CREATIVES_FUNDO = [
-  { ad: '120248014555200519', src: 'assets/creatives/fundo-aguas-claras.jpg', label: 'Jardim Águas Claras — vídeo "Simule sua parcela no WhatsApp"', badge: 'VÍDEO' },
-  { ad: '120248151545970519', src: 'assets/creatives/correspondente-caixa.jpg', label: 'MCMV — vídeo correspondente Caixa, "Parcela menor que o aluguel"', badge: 'VÍDEO' }
+  { ad: '120248014555200519', src: 'assets/creatives/fundo-aguas-claras.jpg', label: 'Jardim Águas Claras — vídeo "Simule sua parcela no WhatsApp"', badge: 'VÍDEO' }
 ];
 
 const CREATIVES_CAPTACAO = [
-  { ad: '120248014732380519', src: 'assets/creatives/captacao-venda-farma.jpg', label: 'Captação para venda — vídeo com Farma, "Coloque seu imóvel para vender"', badge: 'VÍDEO' },
-  { ad: '120248014708140519', src: 'assets/creatives/captacao-locacao-farma.jpg', label: 'Captação para locação — vídeo com Farma, "Temos inquilinos para seu imóvel"', badge: 'VÍDEO' }
+  { ad: '120248014732380519', src: 'assets/creatives/captacao-venda-farma.jpg', label: 'Captação para venda — vídeo com Farma, "Coloque seu imóvel para vender"', badge: 'VÍDEO' }
 ];
 
 function populateCreatives(list, wrapId, sectionId){
@@ -542,15 +549,14 @@ populateCreatives(CREATIVES_CAPTACAO, 'creativesCaptacao', 'creativesCaptacaoSec
 
 const ACTIVE_ADS = [
   { group: 'Topo de funil' },
-  { name: 'Vídeo institucional — escritório', conversas: null, custo: null, alcance: 119024, impressoes: 345364, valor: 546.15 },
-  { name: 'Vídeo correspondente Caixa', conversas: null, custo: null, alcance: 4496, impressoes: 5423, valor: 14.10 },
-  { name: 'Vídeo paródia Ipiranga', conversas: null, custo: null, alcance: 3365, impressoes: 4257, valor: 8.74 },
+  { name: 'Vídeo correspondente Caixa', conversas: null, custo: null, alcance: 31705, impressoes: 70501, valor: 170.35 },
+  { name: 'Vídeo paródia Ipiranga', conversas: null, custo: null, alcance: 15368, impressoes: 26686, valor: 62.13 },
   { group: 'Fundo de funil' },
-  { name: 'Jardim Águas Claras — vídeo', conversas: 81, custo: 2.85, alcance: 7070, impressoes: 18002, valor: 231.22 },
-  { name: 'MCMV — vídeo correspondente Caixa', conversas: 6, custo: 19.44, alcance: 2068, impressoes: 4833, valor: 116.62 },
+  { name: 'Jardim Águas Claras — vídeo', conversas: 150, custo: 3.24, alcance: 10454, impressoes: 30086, valor: 486.53 },
+  { name: 'Apartamentos — vídeo Léo', conversas: 46, custo: 3.95, alcance: 3211, impressoes: 7675, valor: 181.88 },
+  { name: 'Apartamentos — carrossel', conversas: 30, custo: 4.63, alcance: 2457, impressoes: 7754, valor: 138.78 },
   { group: 'Captação de proprietários' },
-  { name: 'Venda — vídeo Farma', conversas: 17, custo: 8.33, alcance: 2719, impressoes: 6727, valor: 141.65 },
-  { name: 'Locação — vídeo Farma', conversas: 7, custo: 20.22, alcance: 3360, impressoes: 7731, valor: 141.53 }
+  { name: 'Venda — vídeo Farma', conversas: 30, custo: 9.84, alcance: 4061, impressoes: 12189, valor: 295.20 }
 ];
 
 function populateActiveAds(){
